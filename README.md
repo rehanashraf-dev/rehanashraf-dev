@@ -1,15 +1,3 @@
-<!--
-  HOW TO USE THIS (delete this comment after setup):
-  1. On GitHub, create a PUBLIC repository named EXACTLY your username
-     (e.g. if your username is rehanashraf, the repo must be named rehanashraf).
-     GitHub will say "You found a secret!" — that repo's README becomes your profile.
-  2. Upload this README.md and the assets/ folder into that repo.
-  3. Replace every rehanashraf-dev below with your real GitHub username.
-  4. Pin your best 4-6 repositories on your profile (Customize your pins).
-  5. To change the name/photo animation, edit generate_squares.py and re-run it,
-     then commit the new assets/*.svg files.
--->
-
 <p align="center">
   <img src="assets/hero.svg" alt="REHAN — built from contribution squares" width="616"/>
 </p>
